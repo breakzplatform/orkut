@@ -3,6 +3,7 @@ node_modules
 .env
 labels.db*
 cursor.txt
+jetstream-cursor.txt*
 cursor
 *.log
 .DS_Store

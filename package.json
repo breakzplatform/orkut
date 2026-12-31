@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "start": "tsx src/main.ts",
-    "dev": "tsx --watch src/main.ts"
+    "dev": "tsx --watch src/main.ts",
+    "test": "tsx --test tests/*.test.ts"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.11",
@@ -14,7 +15,6 @@
   },
   "dependencies": {
     "@atproto/api": "^0.13.0",
-    "@skyware/firehose": "^0.3.1",
     "@skyware/labeler": "^0.1.2-fix.1",
     "dotenv": "^16.4.5"
   }

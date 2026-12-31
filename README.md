@@ -9,7 +9,7 @@ DID = "did:plc:xxx"
 SIGNING_KEY = "xxx"
 ```
 
-A `cursor.txt` also needs to be present. It can be left empty, and will update the file every minute with a new cursor.
+Likes come from [Jetstream](https://github.com/bluesky-social/jetstream), filtered to `app.bsky.feed.like`. The app saves its position in `jetstream-cursor.txt` every 30 seconds and creates the file on the first run.
 
 Create labels with `npx @skyware/labeler label add` and edit `src/constants.ts` with the related post rkeys and label IDs.
 
